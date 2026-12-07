@@ -1,2 +1,4 @@
 # CLAUDEPROJECT
-UN ESPACIO DONDE PODEMOS PROFUNDIZAR MAS SOBRE EL USO CORRETO DE LA AI CLADE
+CLAUDEPROJECT es un proyecto de código abierto enfocado en construir herramientas y flujos de trabajo modulares, accesibles y bien documentados para desarrolladores y creadores independientes. Aunque es una iniciativa emergente que aún no alcanza métricas masivas de descargas, llena un vacío clave en el ecosistema hispanohablante y de desarrolladores independientes: ofrecer implementaciones prácticas, limpias y listas para adaptar sin la complejidad ni las barreras de pago de las soluciones comerciales tradicionales.
+
+El repositorio se mantiene activo en GitHub mediante desarrollo iterativo continuo, priorizando una arquitectura reutilizable, código claro y documentación abierta para que cualquier miembro de la comunidad pueda bifurcarlo, auditarlo y construir sobre él desde el primer día.
